@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "explosionoverhaul:block/vinlanx_the_light" },
+    "facing=south": { "model": "explosionoverhaul:block/vinlanx_the_light", "y": 180 },
+    "facing=east": { "model": "explosionoverhaul:block/vinlanx_the_light", "y": 90 },
+    "facing=west": { "model": "explosionoverhaul:block/vinlanx_the_light", "y": 270 }
+  }
+}

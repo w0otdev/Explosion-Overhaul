@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "explosionoverhaul:block/vinlanxthelight"
+  },
+  "particle": "explosionoverhaul:block/vinlanxthelight"
+}

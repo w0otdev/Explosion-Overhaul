@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "com.vinlanx.explosionoverhaul.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "com.vinlanx.explosionoverhaul.mixin.ExplosionOverhaulMixinPlugin",
+  "mixins": [
+    "ExplosionMixin"
+  ],
+  "client": [
+    "ClientExplosionSoundMixin",
+    "GameRendererBlurMixin",
+    "ChannelAccessor",
+    "ChannelLowpassMixin",
+    "SoundEngineAudioQueueMixin",
+    "SoundPhysicsEnvironmentMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

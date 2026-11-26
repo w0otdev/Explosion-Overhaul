@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "explosionoverhaul",
+  "version": "${version}",
+  "name": "Explosion Overhaul: A new level of destruction",
+  "description": "Realistic explosion visuals, dynamic distance/environment-based sounds, shockwaves, and concussion effects (block breaking & modification disabled).",
+  "authors": [
+    "Vinlanx"
+  ],
+  "contact": {
+    "homepage": "https://vinlanx.github.io/vinlanx/"
+  },
+  "license": "All rights reserved",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vinlanx.explosionoverhaul.ExplosionOverhaul"
+    ],
+    "client": [
+      "com.vinlanx.explosionoverhaul.ExplosionOverhaulClient"
+    ],
+    "modmenu": [
+      "com.vinlanx.explosionoverhaul.client.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "explosionoverhaul.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

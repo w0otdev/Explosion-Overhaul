@@ -1,0 +1,1743 @@
+{
+  "low": {
+    "sounds": [
+       "explosionoverhaul:low"
+    ]
+  },
+  "explode_close_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_1_1"
+    ]
+  },
+  "explode_close_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_1_2"
+    ]
+  },
+  "explode_close_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_1_3"
+    ]
+  },
+  "explode_close_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_2_1"
+    ]
+  },
+  "explode_close_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_2_2"
+    ]
+  },
+  "explode_close_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_2_3"
+    ]
+  },
+  "explode_close_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_3_1"
+    ]
+  },
+  "explode_close_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_3_2"
+    ]
+  },
+  "explode_close_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_3_3"
+    ]
+  },
+  "explode_close_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_4_1"
+    ]
+  },
+  "explode_close_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_4_2"
+    ]
+  },
+  "explode_close_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_4_3"
+    ]
+  },
+  "explode_close_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_5_1"
+    ]
+  },
+  "explode_close_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_5_2"
+    ]
+  },
+  "explode_close_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_5_3"
+    ]
+  },
+  "explode_close_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_6_1"
+    ]
+  },
+  "explode_close_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_6_2"
+    ]
+  },
+  "explode_close_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_6_3"
+    ]
+  },
+  "explode_close_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_7_1"
+    ]
+  },
+  "explode_close_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_7_2"
+    ]
+  },
+  "explode_close_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_close_power_7_3"
+    ]
+  },
+  "explode_medium_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_1_1"
+    ]
+  },
+  "explode_medium_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_1_2"
+    ]
+  },
+  "explode_medium_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_1_3"
+    ]
+  },
+  "explode_medium_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_2_1"
+    ]
+  },
+  "explode_medium_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_2_2"
+    ]
+  },
+  "explode_medium_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_2_3"
+    ]
+  },
+  "explode_medium_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_3_1"
+    ]
+  },
+  "explode_medium_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_3_2"
+    ]
+  },
+  "explode_medium_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_3_3"
+    ]
+  },
+  "explode_medium_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_4_1"
+    ]
+  },
+  "explode_medium_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_4_2"
+    ]
+  },
+  "explode_medium_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_4_3"
+    ]
+  },
+  "explode_medium_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_5_1"
+    ]
+  },
+  "explode_medium_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_5_2"
+    ]
+  },
+  "explode_medium_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_5_3"
+    ]
+  },
+  "explode_medium_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_6_1"
+    ]
+  },
+  "explode_medium_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_6_2"
+    ]
+  },
+  "explode_medium_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_6_3"
+    ]
+  },
+  "explode_medium_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_7_1"
+    ]
+  },
+  "explode_medium_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_7_2"
+    ]
+  },
+  "explode_medium_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_power_7_3"
+    ]
+  },
+  "explode_medium_cave_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_1_1"
+    ]
+  },
+  "explode_medium_cave_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_1_2"
+    ]
+  },
+  "explode_medium_cave_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_1_3"
+    ]
+  },
+  "explode_medium_cave_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_2_1"
+    ]
+  },
+  "explode_medium_cave_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_2_2"
+    ]
+  },
+  "explode_medium_cave_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_2_3"
+    ]
+  },
+  "explode_medium_cave_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_3_1"
+    ]
+  },
+  "explode_medium_cave_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_3_2"
+    ]
+  },
+  "explode_medium_cave_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_3_3"
+    ]
+  },
+  "explode_medium_cave_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_4_1"
+    ]
+  },
+  "explode_medium_cave_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_4_2"
+    ]
+  },
+  "explode_medium_cave_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_4_3"
+    ]
+  },
+  "explode_medium_cave_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_5_1"
+    ]
+  },
+  "explode_medium_cave_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_5_2"
+    ]
+  },
+  "explode_medium_cave_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_5_3"
+    ]
+  },
+  "explode_medium_cave_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_6_1"
+    ]
+  },
+  "explode_medium_cave_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_6_2"
+    ]
+  },
+  "explode_medium_cave_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_6_3"
+    ]
+  },
+  "explode_medium_cave_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_7_1"
+    ]
+  },
+  "explode_medium_cave_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_7_2"
+    ]
+  },
+  "explode_medium_cave_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_power_7_3"
+    ]
+  },
+  "explode_medium_to_house_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_1_1"
+    ]
+  },
+  "explode_medium_to_house_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_1_2"
+    ]
+  },
+  "explode_medium_to_house_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_1_3"
+    ]
+  },
+  "explode_medium_to_house_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_2_1"
+    ]
+  },
+  "explode_medium_to_house_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_2_2"
+    ]
+  },
+  "explode_medium_to_house_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_2_3"
+    ]
+  },
+  "explode_medium_to_house_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_3_1"
+    ]
+  },
+  "explode_medium_to_house_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_3_2"
+    ]
+  },
+  "explode_medium_to_house_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_3_3"
+    ]
+  },
+  "explode_medium_to_house_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_4_1"
+    ]
+  },
+  "explode_medium_to_house_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_4_2"
+    ]
+  },
+  "explode_medium_to_house_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_4_3"
+    ]
+  },
+  "explode_medium_to_house_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_5_1"
+    ]
+  },
+  "explode_medium_to_house_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_5_2"
+    ]
+  },
+  "explode_medium_to_house_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_5_3"
+    ]
+  },
+  "explode_medium_to_house_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_6_1"
+    ]
+  },
+  "explode_medium_to_house_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_6_2"
+    ]
+  },
+  "explode_medium_to_house_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_6_3"
+    ]
+  },
+  "explode_medium_to_house_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_7_1"
+    ]
+  },
+  "explode_medium_to_house_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_7_2"
+    ]
+  },
+  "explode_medium_to_house_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_to_house_power_7_3"
+    ]
+  },
+  "explode_medium_underground_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_1_1"
+    ]
+  },
+  "explode_medium_underground_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_1_2"
+    ]
+  },
+  "explode_medium_underground_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_1_3"
+    ]
+  },
+  "explode_medium_underground_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_2_1"
+    ]
+  },
+  "explode_medium_underground_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_2_2"
+    ]
+  },
+  "explode_medium_underground_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_2_3"
+    ]
+  },
+  "explode_medium_underground_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_3_1"
+    ]
+  },
+  "explode_medium_underground_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_3_2"
+    ]
+  },
+  "explode_medium_underground_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_3_3"
+    ]
+  },
+  "explode_medium_underground_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_4_1"
+    ]
+  },
+  "explode_medium_underground_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_4_2"
+    ]
+  },
+  "explode_medium_underground_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_4_3"
+    ]
+  },
+  "explode_medium_underground_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_5_1"
+    ]
+  },
+  "explode_medium_underground_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_5_2"
+    ]
+  },
+  "explode_medium_underground_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_5_3"
+    ]
+  },
+  "explode_medium_underground_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_6_1"
+    ]
+  },
+  "explode_medium_underground_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_6_2"
+    ]
+  },
+  "explode_medium_underground_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_6_3"
+    ]
+  },
+  "explode_medium_underground_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_7_1"
+    ]
+  },
+  "explode_medium_underground_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_7_2"
+    ]
+  },
+  "explode_medium_underground_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_underground_power_7_3"
+    ]
+  },
+  "explode_medium_cave_to_house_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_1_1"
+    ]
+  },
+  "explode_medium_cave_to_house_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_1_2"
+    ]
+  },
+  "explode_medium_cave_to_house_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_1_3"
+    ]
+  },
+  "explode_medium_cave_to_house_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_2_1"
+    ]
+  },
+  "explode_medium_cave_to_house_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_2_2"
+    ]
+  },
+  "explode_medium_cave_to_house_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_2_3"
+    ]
+  },
+  "explode_medium_cave_to_house_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_3_1"
+    ]
+  },
+  "explode_medium_cave_to_house_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_3_2"
+    ]
+  },
+  "explode_medium_cave_to_house_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_3_3"
+    ]
+  },
+  "explode_medium_cave_to_house_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_4_1"
+    ]
+  },
+  "explode_medium_cave_to_house_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_4_2"
+    ]
+  },
+  "explode_medium_cave_to_house_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_4_3"
+    ]
+  },
+  "explode_medium_cave_to_house_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_5_1"
+    ]
+  },
+  "explode_medium_cave_to_house_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_5_2"
+    ]
+  },
+  "explode_medium_cave_to_house_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_5_3"
+    ]
+  },
+  "explode_medium_cave_to_house_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_6_1"
+    ]
+  },
+  "explode_medium_cave_to_house_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_6_2"
+    ]
+  },
+  "explode_medium_cave_to_house_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_6_3"
+    ]
+  },
+  "explode_medium_cave_to_house_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_7_1"
+    ]
+  },
+  "explode_medium_cave_to_house_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_7_2"
+    ]
+  },
+  "explode_medium_cave_to_house_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_medium_cave_to_house_power_7_3"
+    ]
+  },
+  "explode_far_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_1_1"
+    ]
+  },
+  "explode_far_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_1_2"
+    ]
+  },
+  "explode_far_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_1_3"
+    ]
+  },
+  "explode_far_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_2_1"
+    ]
+  },
+  "explode_far_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_2_2"
+    ]
+  },
+  "explode_far_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_2_3"
+    ]
+  },
+  "explode_far_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_3_1"
+    ]
+  },
+  "explode_far_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_3_2"
+    ]
+  },
+  "explode_far_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_3_3"
+    ]
+  },
+  "explode_far_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_4_1"
+    ]
+  },
+  "explode_far_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_4_2"
+    ]
+  },
+  "explode_far_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_4_3"
+    ]
+  },
+  "explode_far_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_5_1"
+    ]
+  },
+  "explode_far_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_5_2"
+    ]
+  },
+  "explode_far_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_5_3"
+    ]
+  },
+  "explode_far_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_6_1"
+    ]
+  },
+  "explode_far_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_6_2"
+    ]
+  },
+  "explode_far_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_6_3"
+    ]
+  },
+  "explode_far_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_7_1"
+    ]
+  },
+  "explode_far_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_7_2"
+    ]
+  },
+  "explode_far_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_power_7_3"
+    ]
+  },
+  "explode_superfar_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_1_1"
+    ]
+  },
+  "explode_superfar_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_1_2"
+    ]
+  },
+  "explode_superfar_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_1_3"
+    ]
+  },
+  "explode_superfar_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_2_1"
+    ]
+  },
+  "explode_superfar_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_2_2"
+    ]
+  },
+  "explode_superfar_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_2_3"
+    ]
+  },
+  "explode_superfar_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_3_1"
+    ]
+  },
+  "explode_superfar_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_3_2"
+    ]
+  },
+  "explode_superfar_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_3_3"
+    ]
+  },
+  "explode_superfar_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_4_1"
+    ]
+  },
+  "explode_superfar_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_4_2"
+    ]
+  },
+  "explode_superfar_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_4_3"
+    ]
+  },
+  "explode_superfar_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_5_1"
+    ]
+  },
+  "explode_superfar_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_5_2"
+    ]
+  },
+  "explode_superfar_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_5_3"
+    ]
+  },
+  "explode_superfar_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_6_1"
+    ]
+  },
+  "explode_superfar_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_6_2"
+    ]
+  },
+  "explode_superfar_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_6_3"
+    ]
+  },
+  "explode_superfar_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_7_1"
+    ]
+  },
+  "explode_superfar_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_7_2"
+    ]
+  },
+  "explode_superfar_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_power_7_3"
+    ]
+  },
+  "explode_far_cave_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_1_1"
+    ]
+  },
+  "explode_far_cave_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_1_2"
+    ]
+  },
+  "explode_far_cave_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_1_3"
+    ]
+  },
+  "explode_far_cave_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_2_1"
+    ]
+  },
+  "explode_far_cave_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_2_2"
+    ]
+  },
+  "explode_far_cave_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_2_3"
+    ]
+  },
+  "explode_far_cave_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_3_1"
+    ]
+  },
+  "explode_far_cave_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_3_2"
+    ]
+  },
+  "explode_far_cave_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_3_3"
+    ]
+  },
+  "explode_far_cave_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_4_1"
+    ]
+  },
+  "explode_far_cave_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_4_2"
+    ]
+  },
+  "explode_far_cave_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_4_3"
+    ]
+  },
+  "explode_far_cave_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_5_1"
+    ]
+  },
+  "explode_far_cave_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_5_2"
+    ]
+  },
+  "explode_far_cave_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_5_3"
+    ]
+  },
+  "explode_far_cave_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_6_1"
+    ]
+  },
+  "explode_far_cave_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_6_2"
+    ]
+  },
+  "explode_far_cave_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_6_3"
+    ]
+  },
+  "explode_far_cave_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_7_1"
+    ]
+  },
+  "explode_far_cave_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_7_2"
+    ]
+  },
+  "explode_far_cave_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_power_7_3"
+    ]
+  },
+  "explode_superfar_cave_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_1_1"
+    ]
+  },
+  "explode_superfar_cave_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_1_2"
+    ]
+  },
+  "explode_superfar_cave_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_1_3"
+    ]
+  },
+  "explode_superfar_cave_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_2_1"
+    ]
+  },
+  "explode_superfar_cave_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_2_2"
+    ]
+  },
+  "explode_superfar_cave_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_2_3"
+    ]
+  },
+  "explode_superfar_cave_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_3_1"
+    ]
+  },
+  "explode_superfar_cave_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_3_2"
+    ]
+  },
+  "explode_superfar_cave_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_3_3"
+    ]
+  },
+  "explode_superfar_cave_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_4_1"
+    ]
+  },
+  "explode_superfar_cave_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_4_2"
+    ]
+  },
+  "explode_superfar_cave_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_4_3"
+    ]
+  },
+  "explode_superfar_cave_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_5_1"
+    ]
+  },
+  "explode_superfar_cave_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_5_2"
+    ]
+  },
+  "explode_superfar_cave_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_5_3"
+    ]
+  },
+  "explode_superfar_cave_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_6_1"
+    ]
+  },
+  "explode_superfar_cave_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_6_2"
+    ]
+  },
+  "explode_superfar_cave_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_6_3"
+    ]
+  },
+  "explode_superfar_cave_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_7_1"
+    ]
+  },
+  "explode_superfar_cave_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_7_2"
+    ]
+  },
+  "explode_superfar_cave_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_power_7_3"
+    ]
+  },
+  "explode_far_to_house_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_1_1"
+    ]
+  },
+  "explode_far_to_house_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_1_2"
+    ]
+  },
+  "explode_far_to_house_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_1_3"
+    ]
+  },
+  "explode_far_to_house_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_2_1"
+    ]
+  },
+  "explode_far_to_house_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_2_2"
+    ]
+  },
+  "explode_far_to_house_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_2_3"
+    ]
+  },
+  "explode_far_to_house_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_3_1"
+    ]
+  },
+  "explode_far_to_house_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_3_2"
+    ]
+  },
+  "explode_far_to_house_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_3_3"
+    ]
+  },
+  "explode_far_to_house_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_4_1"
+    ]
+  },
+  "explode_far_to_house_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_4_2"
+    ]
+  },
+  "explode_far_to_house_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_4_3"
+    ]
+  },
+  "explode_far_to_house_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_5_1"
+    ]
+  },
+  "explode_far_to_house_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_5_2"
+    ]
+  },
+  "explode_far_to_house_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_5_3"
+    ]
+  },
+  "explode_far_to_house_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_6_1"
+    ]
+  },
+  "explode_far_to_house_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_6_2"
+    ]
+  },
+  "explode_far_to_house_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_6_3"
+    ]
+  },
+  "explode_far_to_house_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_7_1"
+    ]
+  },
+  "explode_far_to_house_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_7_2"
+    ]
+  },
+  "explode_far_to_house_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_to_house_power_7_3"
+    ]
+  },
+  "explode_far_cave_to_house_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_1_1"
+    ]
+  },
+  "explode_far_cave_to_house_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_1_2"
+    ]
+  },
+  "explode_far_cave_to_house_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_1_3"
+    ]
+  },
+  "explode_far_cave_to_house_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_2_1"
+    ]
+  },
+  "explode_far_cave_to_house_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_2_2"
+    ]
+  },
+  "explode_far_cave_to_house_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_2_3"
+    ]
+  },
+  "explode_far_cave_to_house_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_3_1"
+    ]
+  },
+  "explode_far_cave_to_house_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_3_2"
+    ]
+  },
+  "explode_far_cave_to_house_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_3_3"
+    ]
+  },
+  "explode_far_cave_to_house_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_4_1"
+    ]
+  },
+  "explode_far_cave_to_house_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_4_2"
+    ]
+  },
+  "explode_far_cave_to_house_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_4_3"
+    ]
+  },
+  "explode_far_cave_to_house_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_5_1"
+    ]
+  },
+  "explode_far_cave_to_house_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_5_2"
+    ]
+  },
+  "explode_far_cave_to_house_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_5_3"
+    ]
+  },
+  "explode_far_cave_to_house_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_6_1"
+    ]
+  },
+  "explode_far_cave_to_house_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_6_2"
+    ]
+  },
+  "explode_far_cave_to_house_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_6_3"
+    ]
+  },
+  "explode_far_cave_to_house_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_7_1"
+    ]
+  },
+  "explode_far_cave_to_house_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_7_2"
+    ]
+  },
+  "explode_far_cave_to_house_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_cave_to_house_power_7_3"
+    ]
+  },
+  "explode_superfar_to_house_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_1_1"
+    ]
+  },
+  "explode_superfar_to_house_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_1_2"
+    ]
+  },
+  "explode_superfar_to_house_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_1_3"
+    ]
+  },
+  "explode_superfar_to_house_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_2_1"
+    ]
+  },
+  "explode_superfar_to_house_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_2_2"
+    ]
+  },
+  "explode_superfar_to_house_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_2_3"
+    ]
+  },
+  "explode_superfar_to_house_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_3_1"
+    ]
+  },
+  "explode_superfar_to_house_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_3_2"
+    ]
+  },
+  "explode_superfar_to_house_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_3_3"
+    ]
+  },
+  "explode_superfar_to_house_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_4_1"
+    ]
+  },
+  "explode_superfar_to_house_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_4_2"
+    ]
+  },
+  "explode_superfar_to_house_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_4_3"
+    ]
+  },
+  "explode_superfar_to_house_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_5_1"
+    ]
+  },
+  "explode_superfar_to_house_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_5_2"
+    ]
+  },
+  "explode_superfar_to_house_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_5_3"
+    ]
+  },
+  "explode_superfar_to_house_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_6_1"
+    ]
+  },
+  "explode_superfar_to_house_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_6_2"
+    ]
+  },
+  "explode_superfar_to_house_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_6_3"
+    ]
+  },
+  "explode_superfar_to_house_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_7_1"
+    ]
+  },
+  "explode_superfar_to_house_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_7_2"
+    ]
+  },
+  "explode_superfar_to_house_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_to_house_power_7_3"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_1_1"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_1_2"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_1_3"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_2_1"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_2_2"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_2_3"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_3_1"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_3_2"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_3_3"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_4_1"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_4_2"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_4_3"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_5_1"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_5_2"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_5_3"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_6_1"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_6_2"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_6_3"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_7_1"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_7_2"
+    ]
+  },
+  "explode_superfar_cave_to_house_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_cave_to_house_power_7_3"
+    ]
+  },
+  "explode_far_underground_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_1_1"
+    ]
+  },
+  "explode_far_underground_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_1_2"
+    ]
+  },
+  "explode_far_underground_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_1_3"
+    ]
+  },
+  "explode_far_underground_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_2_1"
+    ]
+  },
+  "explode_far_underground_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_2_2"
+    ]
+  },
+  "explode_far_underground_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_2_3"
+    ]
+  },
+  "explode_far_underground_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_3_1"
+    ]
+  },
+  "explode_far_underground_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_3_2"
+    ]
+  },
+  "explode_far_underground_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_3_3"
+    ]
+  },
+  "explode_far_underground_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_4_1"
+    ]
+  },
+  "explode_far_underground_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_4_2"
+    ]
+  },
+  "explode_far_underground_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_4_3"
+    ]
+  },
+  "explode_far_underground_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_5_1"
+    ]
+  },
+  "explode_far_underground_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_5_2"
+    ]
+  },
+  "explode_far_underground_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_5_3"
+    ]
+  },
+  "explode_far_underground_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_6_1"
+    ]
+  },
+  "explode_far_underground_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_6_2"
+    ]
+  },
+  "explode_far_underground_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_6_3"
+    ]
+  },
+  "explode_far_underground_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_7_1"
+    ]
+  },
+  "explode_far_underground_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_7_2"
+    ]
+  },
+  "explode_far_underground_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_far_underground_power_7_3"
+    ]
+  },
+  "explode_superfar_underground_power_1_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_1_1"
+    ]
+  },
+  "explode_superfar_underground_power_1_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_1_2"
+    ]
+  },
+  "explode_superfar_underground_power_1_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_1_3"
+    ]
+  },
+  "explode_superfar_underground_power_2_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_2_1"
+    ]
+  },
+  "explode_superfar_underground_power_2_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_2_2"
+    ]
+  },
+  "explode_superfar_underground_power_2_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_2_3"
+    ]
+  },
+  "explode_superfar_underground_power_3_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_3_1"
+    ]
+  },
+  "explode_superfar_underground_power_3_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_3_2"
+    ]
+  },
+  "explode_superfar_underground_power_3_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_3_3"
+    ]
+  },
+  "explode_superfar_underground_power_4_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_4_1"
+    ]
+  },
+  "explode_superfar_underground_power_4_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_4_2"
+    ]
+  },
+  "explode_superfar_underground_power_4_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_4_3"
+    ]
+  },
+  "explode_superfar_underground_power_5_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_5_1"
+    ]
+  },
+  "explode_superfar_underground_power_5_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_5_2"
+    ]
+  },
+  "explode_superfar_underground_power_5_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_5_3"
+    ]
+  },
+  "explode_superfar_underground_power_6_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_6_1"
+    ]
+  },
+  "explode_superfar_underground_power_6_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_6_2"
+    ]
+  },
+  "explode_superfar_underground_power_6_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_6_3"
+    ]
+  },
+  "explode_superfar_underground_power_7_1": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_7_1"
+    ]
+  },
+  "explode_superfar_underground_power_7_2": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_7_2"
+    ]
+  },
+  "explode_superfar_underground_power_7_3": {
+    "sounds": [
+      "explosionoverhaul:explode_superfar_underground_power_7_3"
+    ]
+  },
+ "dust": {
+    "sounds": [
+      "explosionoverhaul:dust"
+    ]
+  },
+ "falling_stones": {
+    "sounds": [
+      "explosionoverhaul:falling_stones"
+    ]
+  },
+ "lamp_flicker_spark_1": {
+    "sounds": [
+      "explosionoverhaul:lamp_flicker_spark_1"
+    ]
+  },
+  "lamp_flicker_spark_2": {
+    "sounds": [
+      "explosionoverhaul:lamp_flicker_spark_2"
+    ]
+  },
+  "lamp_flicker_spark_3": {
+    "sounds": [
+      "explosionoverhaul:lamp_flicker_spark_3"
+    ]
+  },
+  "intro_music": {
+    "sounds": [
+      "explosionoverhaul:music"
+    ]
+  },
+  "intro_boom": {
+    "sounds": [
+      "explosionoverhaul:boom"
+    ]
+  },
+
+  "intro_boom_2": {
+    "sounds": [
+      "explosionoverhaul:boom_2"
+    ]
+  },
+  "button_sound": {
+    "sounds": [
+      "explosionoverhaul:button_sound"
+    ]
+  },
+   "lab": {
+    "sounds": [
+      "explosionoverhaul:lab"
+    ]
+  },
+   "dab": {
+    "sounds": [
+      "explosionoverhaul:dab"
+    ]
+  }
+}

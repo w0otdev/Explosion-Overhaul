@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "explosionoverhaul_test",
+  "version": "1.0.0",
+  "name": "Explosion Overhaul GameTests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "com.vinlanx.explosionoverhaul.test.NoBlockModificationGameTest"
+    ]
+  },
+  "depends": {
+    "explosionoverhaul": "*"
+  }
+}
